@@ -1,0 +1,11 @@
+COMO COMPILAR?
+1) Instalar Python
+Windows
+Baixe o instalador do Python (recomendo 3.10/3.11) em python.org e execute.
+2) Instalar biblioteca Qt para Python (NO TERMINAL)
+	pip install --upgrade pip
+	pip install pyside6
+Já pode rodar o protótipo
+
+NB: Para login use: usuario "admin" senha "admin".
+

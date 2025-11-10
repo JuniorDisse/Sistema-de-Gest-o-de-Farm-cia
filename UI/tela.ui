@@ -1,0 +1,1399 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1067</width>
+    <height>679</height>
+   </rect>
+  </property>
+  <property name="minimumSize">
+   <size>
+    <width>800</width>
+    <height>600</height>
+   </size>
+  </property>
+  <property name="windowTitle">
+   <string>Sistema de Farmácia</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">QMainWindow {
+    background-color: #f5f5f5;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+QPushButton {
+    border: none;
+    border-radius: 8px;
+    padding: 12px;
+    font-weight: 600;
+}
+
+QPushButton:hover {
+    background-color: #1976D2;
+}
+
+QLineEdit, QSpinBox, QComboBox {
+    border: 2px solid #e0e0e0;
+    border-radius: 6px;
+    padding: 8px 12px;
+    font-size: 14px;
+    background-color: white;
+}
+
+QLineEdit:focus, QSpinBox:focus, QComboBox:focus {
+    border-color: #2196F3;
+}
+
+QTableWidget {
+    background-color: white;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    alternate-background-color: #f8f9fa;
+}
+
+QHeaderView::section {
+    background-color: #2196F3;
+    color: white;
+    padding: 10px;
+    border: none;
+    font-weight: bold;
+}
+
+QTabWidget::pane {
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    background-color: white;
+}
+
+QTabBar::tab {
+    background-color: #f0f0f0;
+    padding: 10px 20px;
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+}
+
+QTabBar::tab:selected {
+    background-color: #2196F3;
+    color: white;
+}
+
+QFrame {
+    border-radius: 8px;
+}</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <layout class="QGridLayout" name="gridLayout">
+    <item row="0" column="0">
+     <widget class="QWidget" name="widget" native="true">
+      <property name="styleSheet">
+       <string notr="true">background-color: #e3f2fd;</string>
+      </property>
+      <layout class="QGridLayout" name="gridLayout_2">
+       <item row="0" column="0">
+        <widget class="QStackedWidget" name="stackedWidget">
+         <property name="currentIndex">
+          <number>0</number>
+         </property>
+         <widget class="QWidget" name="pageMain">
+          <layout class="QGridLayout" name="gridLayout_4">
+           <item row="0" column="0">
+            <widget class="QWidget" name="widget_2" native="true">
+             <property name="styleSheet">
+              <string notr="true">background-color: #e3f2fd;</string>
+             </property>
+             <layout class="QGridLayout" name="gridLayout_3">
+              <item row="0" column="0">
+               <layout class="QVBoxLayout" name="verticalLayout_2">
+                <item>
+                 <widget class="QLabel" name="label_welcome">
+                  <property name="styleSheet">
+                   <string notr="true">font-size: 24px;
+font-weight: bold;
+color: #1976d2;
+padding: 20px;</string>
+                  </property>
+                  <property name="text">
+                   <string>Sistema de Gestão Farmacêutica</string>
+                  </property>
+                  <property name="alignment">
+                   <set>Qt::AlignmentFlag::AlignCenter</set>
+                  </property>
+                 </widget>
+                </item>
+                <item>
+                 <widget class="QFrame" name="frame_stats">
+                  <property name="styleSheet">
+                   <string notr="true">background-color: white;
+border-radius: 12px;
+padding: 20px;
+border: 1px solid #e0e0e0;</string>
+                  </property>
+                  <property name="frameShape">
+                   <enum>QFrame::Shape::StyledPanel</enum>
+                  </property>
+                  <property name="frameShadow">
+                   <enum>QFrame::Shadow::Raised</enum>
+                  </property>
+                  <layout class="QHBoxLayout" name="horizontalLayout_3">
+                   <item>
+                    <widget class="QFrame" name="frame_stat1">
+                     <property name="styleSheet">
+                      <string notr="true">background-color: #e8f5e8;
+border-left: 4px solid #4caf50;
+padding: 15px;
+border-radius: 8px;</string>
+                     </property>
+                     <property name="frameShape">
+                      <enum>QFrame::Shape::StyledPanel</enum>
+                     </property>
+                     <property name="frameShadow">
+                      <enum>QFrame::Shadow::Raised</enum>
+                     </property>
+                     <layout class="QVBoxLayout" name="verticalLayout_5">
+                      <item>
+                       <widget class="QLabel" name="label_stat1_title">
+                        <property name="styleSheet">
+                         <string notr="true">color: #546e7a;
+font-size: 12px;
+font-weight: bold;</string>
+                        </property>
+                        <property name="text">
+                         <string>PRODUTOS EM ESTOQUE</string>
+                        </property>
+                       </widget>
+                      </item>
+                      <item>
+                       <widget class="QLabel" name="label_stat1_value">
+                        <property name="styleSheet">
+                         <string notr="true">font-size: 28px;
+font-weight: bold;
+color: #4caf50;</string>
+                        </property>
+                        <property name="text">
+                         <string>42</string>
+                        </property>
+                       </widget>
+                      </item>
+                     </layout>
+                    </widget>
+                   </item>
+                   <item>
+                    <widget class="QFrame" name="frame_stat2">
+                     <property name="styleSheet">
+                      <string notr="true">background-color: #ffebee;
+border-left: 4px solid #f44336;
+padding: 15px;
+border-radius: 8px;</string>
+                     </property>
+                     <property name="frameShape">
+                      <enum>QFrame::Shape::StyledPanel</enum>
+                     </property>
+                     <property name="frameShadow">
+                      <enum>QFrame::Shadow::Raised</enum>
+                     </property>
+                     <layout class="QVBoxLayout" name="verticalLayout_6">
+                      <item>
+                       <widget class="QLabel" name="label_stat2_title">
+                        <property name="styleSheet">
+                         <string notr="true">color: #546e7a;
+font-size: 12px;
+font-weight: bold;</string>
+                        </property>
+                        <property name="text">
+                         <string>ESTOQUE BAIXO</string>
+                        </property>
+                       </widget>
+                      </item>
+                      <item>
+                       <widget class="QLabel" name="label_stat2_value">
+                        <property name="styleSheet">
+                         <string notr="true">font-size: 28px;
+font-weight: bold;
+color: #f44336;</string>
+                        </property>
+                        <property name="text">
+                         <string>5</string>
+                        </property>
+                       </widget>
+                      </item>
+                     </layout>
+                    </widget>
+                   </item>
+                   <item>
+                    <widget class="QFrame" name="frame_stat3">
+                     <property name="styleSheet">
+                      <string notr="true">background-color: #e3f2fd;
+border-left: 4px solid #2196f3;
+padding: 15px;
+border-radius: 8px;</string>
+                     </property>
+                     <property name="frameShape">
+                      <enum>QFrame::Shape::StyledPanel</enum>
+                     </property>
+                     <property name="frameShadow">
+                      <enum>QFrame::Shadow::Raised</enum>
+                     </property>
+                     <layout class="QVBoxLayout" name="verticalLayout_16">
+                      <item>
+                       <widget class="QLabel" name="label_stat3_title">
+                        <property name="styleSheet">
+                         <string notr="true">color: #546e7a;
+font-size: 12px;
+font-weight: bold;</string>
+                        </property>
+                        <property name="text">
+                         <string>VENDAS HOJE</string>
+                        </property>
+                       </widget>
+                      </item>
+                      <item>
+                       <widget class="QLabel" name="label_stat3_value">
+                        <property name="styleSheet">
+                         <string notr="true">font-size: 28px;
+font-weight: bold;
+color: #2196f3;</string>
+                        </property>
+                        <property name="text">
+                         <string>4990MZN</string>
+                        </property>
+                       </widget>
+                      </item>
+                     </layout>
+                    </widget>
+                   </item>
+                  </layout>
+                 </widget>
+                </item>
+                <item>
+                 <widget class="Line" name="line_2">
+                  <property name="orientation">
+                   <enum>Qt::Orientation::Horizontal</enum>
+                  </property>
+                 </widget>
+                </item>
+               </layout>
+              </item>
+              <item row="1" column="0">
+               <layout class="QHBoxLayout" name="horizontalLayout_2">
+                <item>
+                 <widget class="QPushButton" name="btnVendas_2">
+                  <property name="toolTip">
+                   <string>Abrir módulo de Vendas</string>
+                  </property>
+                  <property name="styleSheet">
+                   <string notr="true">background-color: #4caf50;
+color: white;
+font-size: 16px;</string>
+                  </property>
+                  <property name="text">
+                   <string/>
+                  </property>
+                  <property name="icon">
+                   <iconset resource="resourcefiles.qrc">
+                    <normaloff>:/imagens/vendas (1).png</normaloff>:/imagens/vendas (1).png</iconset>
+                  </property>
+                  <property name="iconSize">
+                   <size>
+                    <width>90</width>
+                    <height>90</height>
+                   </size>
+                  </property>
+                 </widget>
+                </item>
+                <item>
+                 <widget class="QPushButton" name="btnUsuario_2">
+                  <property name="toolTip">
+                   <string>Gerenciar Usuários</string>
+                  </property>
+                  <property name="styleSheet">
+                   <string notr="true">background-color: #2196f3;
+color: white;
+font-size: 16px;</string>
+                  </property>
+                  <property name="text">
+                   <string/>
+                  </property>
+                  <property name="icon">
+                   <iconset resource="resourcefiles.qrc">
+                    <normaloff>:/imagens/novo-usuario.png</normaloff>:/imagens/novo-usuario.png</iconset>
+                  </property>
+                  <property name="iconSize">
+                   <size>
+                    <width>90</width>
+                    <height>90</height>
+                   </size>
+                  </property>
+                 </widget>
+                </item>
+                <item>
+                 <widget class="QPushButton" name="btnEstoque_2">
+                  <property name="toolTip">
+                   <string>Gerenciar Estoque</string>
+                  </property>
+                  <property name="styleSheet">
+                   <string notr="true">background-color: #ff9800;
+color: white;
+font-size: 16px;</string>
+                  </property>
+                  <property name="text">
+                   <string/>
+                  </property>
+                  <property name="icon">
+                   <iconset resource="resourcefiles.qrc">
+                    <normaloff>:/imagens/grafico.png</normaloff>:/imagens/grafico.png</iconset>
+                  </property>
+                  <property name="iconSize">
+                   <size>
+                    <width>90</width>
+                    <height>90</height>
+                   </size>
+                  </property>
+                 </widget>
+                </item>
+                <item>
+                 <widget class="QPushButton" name="btnRelatorio_2">
+                  <property name="toolTip">
+                   <string>Gerar Relatórios</string>
+                  </property>
+                  <property name="styleSheet">
+                   <string notr="true">background-color: #9c27b0;
+color: white;
+font-size: 16px;</string>
+                  </property>
+                  <property name="text">
+                   <string/>
+                  </property>
+                  <property name="icon">
+                   <iconset resource="resourcefiles.qrc">
+                    <normaloff>:/imagens/gestao-de-produtos.png</normaloff>:/imagens/gestao-de-produtos.png</iconset>
+                  </property>
+                  <property name="iconSize">
+                   <size>
+                    <width>90</width>
+                    <height>90</height>
+                   </size>
+                  </property>
+                 </widget>
+                </item>
+               </layout>
+              </item>
+              <item row="2" column="0">
+               <layout class="QHBoxLayout" name="horizontalLayout">
+                <item>
+                 <layout class="QVBoxLayout" name="verticalLayout_3">
+                  <item>
+                   <widget class="QPushButton" name="btnVendas">
+                    <property name="toolTip">
+                     <string>Iniciar nova venda</string>
+                    </property>
+                    <property name="styleSheet">
+                     <string notr="true">background-color: #4caf50;
+color: white;
+font-size: 14px;</string>
+                    </property>
+                    <property name="text">
+                     <string>REALIZAR VENDA</string>
+                    </property>
+                   </widget>
+                  </item>
+                  <item>
+                   <widget class="QPushButton" name="btnUsuario">
+                    <property name="toolTip">
+                     <string>Cadastrar e editar usuários</string>
+                    </property>
+                    <property name="styleSheet">
+                     <string notr="true">background-color: #2196f3;
+color: white;
+font-size: 14px;</string>
+                    </property>
+                    <property name="text">
+                     <string>GERENCIAR USUÁRIOS</string>
+                    </property>
+                   </widget>
+                  </item>
+                 </layout>
+                </item>
+                <item>
+                 <layout class="QVBoxLayout" name="verticalLayout_4">
+                  <item>
+                   <widget class="QPushButton" name="btnEstoque">
+                    <property name="toolTip">
+                     <string>Controlar inventário de produtos</string>
+                    </property>
+                    <property name="styleSheet">
+                     <string notr="true">background-color: #ff9800;
+color: white;
+font-size: 14px;</string>
+                    </property>
+                    <property name="text">
+                     <string>GERENCIAR ESTOQUE</string>
+                    </property>
+                   </widget>
+                  </item>
+                  <item>
+                   <widget class="QPushButton" name="btnRelatorio">
+                    <property name="toolTip">
+                     <string>Relatórios de vendas e estoque</string>
+                    </property>
+                    <property name="styleSheet">
+                     <string notr="true">background-color: #9c27b0;
+color: white;
+font-size: 14px;</string>
+                    </property>
+                    <property name="text">
+                     <string>GERAR RELATÓRIOS</string>
+                    </property>
+                   </widget>
+                  </item>
+                 </layout>
+                </item>
+               </layout>
+              </item>
+             </layout>
+            </widget>
+           </item>
+          </layout>
+         </widget>
+         <widget class="QWidget" name="pageUser">
+          <layout class="QGridLayout" name="gridLayout_7">
+           <item row="0" column="0">
+            <layout class="QHBoxLayout" name="horizontalLayout_12">
+             <item>
+              <widget class="QPushButton" name="btnVoltar">
+               <property name="toolTip">
+                <string>Voltar para a tela principal</string>
+               </property>
+               <property name="styleSheet">
+                <string notr="true">background-color: #757575;
+color: white;</string>
+               </property>
+               <property name="text">
+                <string>Voltar</string>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <spacer name="horizontalSpacer_3">
+               <property name="orientation">
+                <enum>Qt::Orientation::Horizontal</enum>
+               </property>
+               <property name="sizeHint" stdset="0">
+                <size>
+                 <width>40</width>
+                 <height>20</height>
+                </size>
+               </property>
+              </spacer>
+             </item>
+             <item>
+              <widget class="QLabel" name="label_10">
+               <property name="styleSheet">
+                <string notr="true">font-size: 24px;
+font-weight: bold;
+color: #1976d2;</string>
+               </property>
+               <property name="text">
+                <string>Gerenciamento de Usuários</string>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <spacer name="horizontalSpacer_4">
+               <property name="orientation">
+                <enum>Qt::Orientation::Horizontal</enum>
+               </property>
+               <property name="sizeHint" stdset="0">
+                <size>
+                 <width>40</width>
+                 <height>20</height>
+                </size>
+               </property>
+              </spacer>
+             </item>
+            </layout>
+           </item>
+           <item row="1" column="0">
+            <widget class="QTabWidget" name="tabWidget">
+             <property name="currentIndex">
+              <number>0</number>
+             </property>
+             <widget class="QWidget" name="tab">
+              <attribute name="title">
+               <string>Cadastrar Usuário</string>
+              </attribute>
+              <layout class="QGridLayout" name="gridLayout_6">
+               <item row="0" column="0">
+                <layout class="QHBoxLayout" name="horizontalLayout_13">
+                 <item>
+                  <layout class="QVBoxLayout" name="verticalLayout_12">
+                   <item>
+                    <widget class="QLabel" name="label_11">
+                     <property name="styleSheet">
+                      <string notr="true">font-weight: bold;
+color: #333;</string>
+                     </property>
+                     <property name="text">
+                      <string>Nome Completo *</string>
+                     </property>
+                    </widget>
+                   </item>
+                   <item>
+                    <widget class="QLabel" name="label_12">
+                     <property name="styleSheet">
+                      <string notr="true">font-weight: bold;
+color: #333;</string>
+                     </property>
+                     <property name="text">
+                      <string>Função *</string>
+                     </property>
+                    </widget>
+                   </item>
+                   <item>
+                    <widget class="QLabel" name="label_13">
+                     <property name="styleSheet">
+                      <string notr="true">font-weight: bold;
+color: #333;</string>
+                     </property>
+                     <property name="text">
+                      <string>Senha *</string>
+                     </property>
+                    </widget>
+                   </item>
+                  </layout>
+                 </item>
+                 <item>
+                  <layout class="QVBoxLayout" name="verticalLayout_11">
+                   <item>
+                    <widget class="QLineEdit" name="lineEdit_nome">
+                     <property name="placeholderText">
+                      <string>Digite o nome completo</string>
+                     </property>
+                    </widget>
+                   </item>
+                   <item>
+                    <widget class="QComboBox" name="comboFuncao">
+                     <item>
+                      <property name="text">
+                       <string>Selecione a função</string>
+                      </property>
+                     </item>
+                     <item>
+                      <property name="text">
+                       <string>Farmacêutico</string>
+                      </property>
+                     </item>
+                     <item>
+                      <property name="text">
+                       <string>Atendente</string>
+                      </property>
+                     </item>
+                     <item>
+                      <property name="text">
+                       <string>Gerente</string>
+                      </property>
+                     </item>
+                    </widget>
+                   </item>
+                   <item>
+                    <widget class="QLineEdit" name="lineEdit_senha">
+                     <property name="echoMode">
+                      <enum>QLineEdit::EchoMode::Password</enum>
+                     </property>
+                     <property name="placeholderText">
+                      <string>Digite a senha</string>
+                     </property>
+                    </widget>
+                   </item>
+                  </layout>
+                 </item>
+                </layout>
+               </item>
+               <item row="1" column="0">
+                <layout class="QHBoxLayout" name="horizontalLayout_14">
+                 <item>
+                  <spacer name="horizontalSpacer_5">
+                   <property name="orientation">
+                    <enum>Qt::Orientation::Horizontal</enum>
+                   </property>
+                   <property name="sizeHint" stdset="0">
+                    <size>
+                     <width>40</width>
+                     <height>20</height>
+                    </size>
+                   </property>
+                  </spacer>
+                 </item>
+                 <item>
+                  <widget class="QPushButton" name="btnCadastrarUsuario">
+                   <property name="styleSheet">
+                    <string notr="true">background-color: #4caf50;
+color: white;
+font-weight: bold;</string>
+                   </property>
+                   <property name="text">
+                    <string>Cadastrar Usuário</string>
+                   </property>
+                  </widget>
+                 </item>
+                </layout>
+               </item>
+              </layout>
+             </widget>
+             <widget class="QWidget" name="tab_2">
+              <attribute name="title">
+               <string>Editar Usuário</string>
+              </attribute>
+              <layout class="QGridLayout" name="gridLayout_8">
+               <item row="0" column="0">
+                <layout class="QHBoxLayout" name="horizontalLayout_15">
+                 <item>
+                  <layout class="QVBoxLayout" name="verticalLayout_13">
+                   <item>
+                    <widget class="QLabel" name="label_15">
+                     <property name="styleSheet">
+                      <string notr="true">font-weight: bold;
+color: #333;</string>
+                     </property>
+                     <property name="text">
+                      <string>ID do Usuário</string>
+                     </property>
+                    </widget>
+                   </item>
+                   <item>
+                    <widget class="QLabel" name="label_17">
+                     <property name="styleSheet">
+                      <string notr="true">font-weight: bold;
+color: #333;</string>
+                     </property>
+                     <property name="text">
+                      <string>Nome</string>
+                     </property>
+                    </widget>
+                   </item>
+                   <item>
+                    <widget class="QLabel" name="label_18">
+                     <property name="styleSheet">
+                      <string notr="true">font-weight: bold;
+color: #333;</string>
+                     </property>
+                     <property name="text">
+                      <string>Função</string>
+                     </property>
+                    </widget>
+                   </item>
+                  </layout>
+                 </item>
+                 <item>
+                  <layout class="QVBoxLayout" name="verticalLayout_14">
+                   <item>
+                    <widget class="QLineEdit" name="lineEdit_id">
+                     <property name="placeholderText">
+                      <string>ID do usuário a editar</string>
+                     </property>
+                    </widget>
+                   </item>
+                   <item>
+                    <widget class="QLineEdit" name="lineEdit_nome_edit">
+                     <property name="placeholderText">
+                      <string>Novo nome</string>
+                     </property>
+                    </widget>
+                   </item>
+                   <item>
+                    <widget class="QComboBox" name="comboFuncaoEdit">
+                     <item>
+                      <property name="text">
+                       <string>Farmacêutico</string>
+                      </property>
+                     </item>
+                     <item>
+                      <property name="text">
+                       <string>Atendente</string>
+                      </property>
+                     </item>
+                     <item>
+                      <property name="text">
+                       <string>Gerente</string>
+                      </property>
+                     </item>
+                    </widget>
+                   </item>
+                  </layout>
+                 </item>
+                </layout>
+               </item>
+               <item row="1" column="0">
+                <layout class="QHBoxLayout" name="horizontalLayout_16">
+                 <item>
+                  <spacer name="horizontalSpacer_6">
+                   <property name="orientation">
+                    <enum>Qt::Orientation::Horizontal</enum>
+                   </property>
+                   <property name="sizeHint" stdset="0">
+                    <size>
+                     <width>40</width>
+                     <height>20</height>
+                    </size>
+                   </property>
+                  </spacer>
+                 </item>
+                 <item>
+                  <widget class="QPushButton" name="btnAtt">
+                   <property name="styleSheet">
+                    <string notr="true">background-color: #2196f3;
+color: white;
+font-weight: bold;</string>
+                   </property>
+                   <property name="text">
+                    <string>Atualizar Usuário</string>
+                   </property>
+                  </widget>
+                 </item>
+                </layout>
+               </item>
+              </layout>
+             </widget>
+            </widget>
+           </item>
+           <item row="2" column="0">
+            <widget class="QTableWidget" name="tblUser">
+             <column>
+              <property name="text">
+               <string>ID</string>
+              </property>
+             </column>
+             <column>
+              <property name="text">
+               <string>Nome</string>
+              </property>
+             </column>
+             <column>
+              <property name="text">
+               <string>Função</string>
+              </property>
+             </column>
+             <column>
+              <property name="text">
+               <string>Data Cadastro</string>
+              </property>
+             </column>
+             <column>
+              <property name="text">
+               <string>Ações</string>
+              </property>
+             </column>
+            </widget>
+           </item>
+          </layout>
+         </widget>
+         <widget class="QWidget" name="pageEstoque">
+          <layout class="QGridLayout" name="gridLayout_9">
+           <item row="0" column="0">
+            <layout class="QVBoxLayout" name="verticalLayout_15">
+             <item>
+              <layout class="QHBoxLayout" name="horizontalLayout_17">
+               <item>
+                <widget class="QPushButton" name="btnVoltar_2">
+                 <property name="styleSheet">
+                  <string notr="true">background-color: #757575;
+color: white;</string>
+                 </property>
+                 <property name="text">
+                  <string>Voltar</string>
+                 </property>
+                </widget>
+               </item>
+               <item>
+                <spacer name="horizontalSpacer_7">
+                 <property name="orientation">
+                  <enum>Qt::Orientation::Horizontal</enum>
+                 </property>
+                 <property name="sizeHint" stdset="0">
+                  <size>
+                   <width>40</width>
+                   <height>20</height>
+                  </size>
+                 </property>
+                </spacer>
+               </item>
+               <item>
+                <widget class="QLabel" name="label_21">
+                 <property name="styleSheet">
+                  <string notr="true">font-size: 24px;
+font-weight: bold;
+color: #1976d2;</string>
+                 </property>
+                 <property name="text">
+                  <string>Gerenciamento de Estoque</string>
+                 </property>
+                </widget>
+               </item>
+               <item>
+                <spacer name="horizontalSpacer_8">
+                 <property name="orientation">
+                  <enum>Qt::Orientation::Horizontal</enum>
+                 </property>
+                 <property name="sizeHint" stdset="0">
+                  <size>
+                   <width>40</width>
+                   <height>20</height>
+                  </size>
+                 </property>
+                </spacer>
+               </item>
+              </layout>
+             </item>
+             <item>
+              <widget class="QLineEdit" name="lineEdit_pesquisa">
+               <property name="placeholderText">
+                <string>Pesquisar medicamento por nome, código ou fornecedor...</string>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QTableWidget" name="tableWidget_estoque">
+               <column>
+                <property name="text">
+                 <string>Código</string>
+                </property>
+               </column>
+               <column>
+                <property name="text">
+                 <string>Nome do Produto</string>
+                </property>
+               </column>
+               <column>
+                <property name="text">
+                 <string>Fornecedor</string>
+                </property>
+               </column>
+               <column>
+                <property name="text">
+                 <string>Preço Compra</string>
+                </property>
+               </column>
+               <column>
+                <property name="text">
+                 <string>Preço Venda</string>
+                </property>
+               </column>
+               <column>
+                <property name="text">
+                 <string>Quantidade</string>
+                </property>
+               </column>
+               <column>
+                <property name="text">
+                 <string>Validade</string>
+                </property>
+               </column>
+               <column>
+                <property name="text">
+                 <string>Status</string>
+                </property>
+               </column>
+              </widget>
+             </item>
+             <item>
+              <layout class="QHBoxLayout" name="horizontalLayout_18">
+               <item>
+                <widget class="QPushButton" name="btnNovoProduto">
+                 <property name="styleSheet">
+                  <string notr="true">background-color: #4caf50;
+color: white;
+font-weight: bold;</string>
+                 </property>
+                 <property name="text">
+                  <string>Novo Produto</string>
+                 </property>
+                </widget>
+               </item>
+               <item>
+                <widget class="QPushButton" name="btnAjustarEstoque">
+                 <property name="styleSheet">
+                  <string notr="true">background-color: #ff9800;
+color: white;
+font-weight: bold;</string>
+                 </property>
+                 <property name="text">
+                  <string>Ajustar Estoque</string>
+                 </property>
+                </widget>
+               </item>
+               <item>
+                <widget class="QPushButton" name="btnImprimirRelatorio">
+                 <property name="styleSheet">
+                  <string notr="true">background-color: #2196f3;
+color: white;
+font-weight: bold;</string>
+                 </property>
+                 <property name="text">
+                  <string>Imprimir Relatório</string>
+                 </property>
+                </widget>
+               </item>
+               <item>
+                <widget class="QPushButton" name="btnExportarDados">
+                 <property name="styleSheet">
+                  <string notr="true">background-color: #9c27b0;
+color: white;
+font-weight: bold;</string>
+                 </property>
+                 <property name="text">
+                  <string>Exportar Dados</string>
+                 </property>
+                </widget>
+               </item>
+              </layout>
+             </item>
+            </layout>
+           </item>
+          </layout>
+         </widget>
+         <widget class="QWidget" name="pageVendas">
+          <layout class="QGridLayout" name="gridLayout_5">
+           <item row="0" column="0" colspan="2">
+            <layout class="QHBoxLayout" name="horizontalLayout_6">
+             <item>
+              <widget class="QPushButton" name="btnVoltarVendas">
+               <property name="styleSheet">
+                <string notr="true">background-color: #757575;
+color: white;</string>
+               </property>
+               <property name="text">
+                <string>Voltar</string>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <spacer name="horizontalSpacer_2">
+               <property name="orientation">
+                <enum>Qt::Orientation::Horizontal</enum>
+               </property>
+               <property name="sizeHint" stdset="0">
+                <size>
+                 <width>40</width>
+                 <height>20</height>
+                </size>
+               </property>
+              </spacer>
+             </item>
+             <item>
+              <widget class="QLabel" name="label_6">
+               <property name="styleSheet">
+                <string notr="true">font-size: 24px;
+font-weight: bold;
+color: #1976d2;</string>
+               </property>
+               <property name="text">
+                <string>Sistema de Vendas</string>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <spacer name="horizontalSpacer">
+               <property name="orientation">
+                <enum>Qt::Orientation::Horizontal</enum>
+               </property>
+               <property name="sizeHint" stdset="0">
+                <size>
+                 <width>40</width>
+                 <height>20</height>
+                </size>
+               </property>
+              </spacer>
+             </item>
+             <item>
+              <widget class="QLabel" name="label_venda_id">
+               <property name="styleSheet">
+                <string notr="true">font-weight: bold;
+color: #666;
+background-color: #f0f0f0;
+padding: 5px 10px;
+border-radius: 4px;</string>
+               </property>
+               <property name="text">
+                <string>Venda: #001234</string>
+               </property>
+              </widget>
+             </item>
+            </layout>
+           </item>
+           <item row="1" column="0" colspan="2">
+            <widget class="QFrame" name="frame_produto">
+             <property name="styleSheet">
+              <string notr="true">background-color: white;
+border-radius: 8px;
+padding: 15px;
+border: 1px solid #e0e0e0;</string>
+             </property>
+             <property name="frameShape">
+              <enum>QFrame::Shape::StyledPanel</enum>
+             </property>
+             <property name="frameShadow">
+              <enum>QFrame::Shadow::Raised</enum>
+             </property>
+             <layout class="QVBoxLayout" name="verticalLayout_10">
+              <item>
+               <layout class="QHBoxLayout" name="horizontalLayout_11">
+                <item>
+                 <layout class="QVBoxLayout" name="verticalLayout">
+                  <item>
+                   <widget class="QLabel" name="label">
+                    <property name="styleSheet">
+                     <string notr="true">font-weight: bold;
+color: #333;</string>
+                    </property>
+                    <property name="text">
+                     <string>Código do Produto *</string>
+                    </property>
+                   </widget>
+                  </item>
+                  <item>
+                   <widget class="QLabel" name="label_2">
+                    <property name="styleSheet">
+                     <string notr="true">font-weight: bold;
+color: #333;</string>
+                    </property>
+                    <property name="text">
+                     <string>Nome do Produto</string>
+                    </property>
+                   </widget>
+                  </item>
+                 </layout>
+                </item>
+                <item>
+                 <layout class="QVBoxLayout" name="verticalLayout_9">
+                  <item>
+                   <layout class="QHBoxLayout" name="horizontalLayout_4">
+                    <item>
+                     <widget class="QLineEdit" name="lineCod">
+                      <property name="placeholderText">
+                       <string>Digite o código do produto</string>
+                      </property>
+                     </widget>
+                    </item>
+                    <item>
+                     <widget class="QPushButton" name="btnPesquisarProduto">
+                      <property name="toolTip">
+                       <string>Buscar produto no estoque</string>
+                      </property>
+                      <property name="styleSheet">
+                       <string notr="true">background-color: #2196f3;
+color: white;
+font-weight: bold;</string>
+                      </property>
+                      <property name="text">
+                       <string>Buscar</string>
+                      </property>
+                     </widget>
+                    </item>
+                   </layout>
+                  </item>
+                  <item>
+                   <layout class="QHBoxLayout" name="horizontalLayout_5">
+                    <item>
+                     <widget class="QLineEdit" name="lineNomeVenda">
+                      <property name="readOnly">
+                       <bool>true</bool>
+                      </property>
+                      <property name="placeholderText">
+                       <string>Nome do produto aparecerá aqui</string>
+                      </property>
+                     </widget>
+                    </item>
+                    <item>
+                     <widget class="QLabel" name="label_3">
+                      <property name="styleSheet">
+                       <string notr="true">font-weight: bold;
+color: #333;</string>
+                      </property>
+                      <property name="text">
+                       <string>Quantidade</string>
+                      </property>
+                     </widget>
+                    </item>
+                    <item>
+                     <widget class="QSpinBox" name="spinQuant">
+                      <property name="minimum">
+                       <number>1</number>
+                      </property>
+                      <property name="maximum">
+                       <number>999</number>
+                      </property>
+                      <property name="value">
+                       <number>1</number>
+                      </property>
+                     </widget>
+                    </item>
+                    <item>
+                     <widget class="QLabel" name="label_4">
+                      <property name="styleSheet">
+                       <string notr="true">font-weight: bold;
+color: #333;</string>
+                      </property>
+                      <property name="text">
+                       <string>Preço Unit.</string>
+                      </property>
+                     </widget>
+                    </item>
+                    <item>
+                     <widget class="QLineEdit" name="linePrecUni">
+                      <property name="placeholderText">
+                       <string>0,00</string>
+                      </property>
+                     </widget>
+                    </item>
+                    <item>
+                     <widget class="QLabel" name="label_5">
+                      <property name="styleSheet">
+                       <string notr="true">font-weight: bold;
+color: #333;</string>
+                      </property>
+                      <property name="text">
+                       <string>Total</string>
+                      </property>
+                     </widget>
+                    </item>
+                    <item>
+                     <widget class="QLineEdit" name="linePrecTotal">
+                      <property name="readOnly">
+                       <bool>true</bool>
+                      </property>
+                      <property name="placeholderText">
+                       <string>0,00</string>
+                      </property>
+                     </widget>
+                    </item>
+                   </layout>
+                  </item>
+                 </layout>
+                </item>
+               </layout>
+              </item>
+              <item>
+               <widget class="QPushButton" name="btnConfirmar">
+                <property name="styleSheet">
+                 <string notr="true">background-color: #4caf50;
+color: white;
+font-weight: bold;
+padding: 12px;</string>
+                </property>
+                <property name="text">
+                 <string>Adicionar à Venda</string>
+                </property>
+               </widget>
+              </item>
+             </layout>
+            </widget>
+           </item>
+           <item row="2" column="0" colspan="2">
+            <widget class="QTableWidget" name="tblVendas">
+             <column>
+              <property name="text">
+               <string>Código</string>
+              </property>
+             </column>
+             <column>
+              <property name="text">
+               <string>Descrição</string>
+              </property>
+             </column>
+             <column>
+              <property name="text">
+               <string>Quant.</string>
+              </property>
+             </column>
+             <column>
+              <property name="text">
+               <string>Preço Uni.</string>
+              </property>
+             </column>
+             <column>
+              <property name="text">
+               <string>Total</string>
+              </property>
+             </column>
+             <column>
+              <property name="text">
+               <string>Ações</string>
+              </property>
+             </column>
+            </widget>
+           </item>
+           <item row="3" column="0" colspan="2">
+            <widget class="QFrame" name="frame_total">
+             <property name="styleSheet">
+              <string notr="true">background-color: white;
+border-radius: 8px;
+padding: 20px;
+border: 1px solid #e0e0e0;</string>
+             </property>
+             <property name="frameShape">
+              <enum>QFrame::Shape::StyledPanel</enum>
+             </property>
+             <property name="frameShadow">
+              <enum>QFrame::Shadow::Raised</enum>
+             </property>
+             <layout class="QVBoxLayout" name="verticalLayout_8">
+              <item>
+               <layout class="QHBoxLayout" name="horizontalLayout_10">
+                <item>
+                 <layout class="QHBoxLayout" name="horizontalLayout_7">
+                  <item>
+                   <widget class="QLabel" name="label_7">
+                    <property name="styleSheet">
+                     <string notr="true">font-weight: bold;
+color: #333;</string>
+                    </property>
+                    <property name="text">
+                     <string>Desconto (%)</string>
+                    </property>
+                   </widget>
+                  </item>
+                  <item>
+                   <widget class="QComboBox" name="cbDesconto">
+                    <item>
+                     <property name="text">
+                      <string>Sem desconto</string>
+                     </property>
+                    </item>
+                    <item>
+                     <property name="text">
+                      <string>5%</string>
+                     </property>
+                    </item>
+                    <item>
+                     <property name="text">
+                      <string>10%</string>
+                     </property>
+                    </item>
+                    <item>
+                     <property name="text">
+                      <string>15%</string>
+                     </property>
+                    </item>
+                   </widget>
+                  </item>
+                 </layout>
+                </item>
+                <item>
+                 <widget class="QRadioButton" name="rbtnParcelado">
+                  <property name="text">
+                   <string>Pagamento Parcelado</string>
+                  </property>
+                 </widget>
+                </item>
+               </layout>
+              </item>
+              <item>
+               <layout class="QVBoxLayout" name="verticalLayout_7">
+                <item>
+                 <layout class="QHBoxLayout" name="horizontalLayout_8">
+                  <item>
+                   <widget class="QLabel" name="label_8">
+                    <property name="styleSheet">
+                     <string notr="true">font-size: 18px;
+font-weight: bold;
+color: #333;</string>
+                    </property>
+                    <property name="text">
+                     <string>Total a Pagar:</string>
+                    </property>
+                   </widget>
+                  </item>
+                  <item>
+                   <widget class="QLabel" name="label_total">
+                    <property name="styleSheet">
+                     <string notr="true">font-size: 24px;
+font-weight: bold;
+color: #4caf50;</string>
+                    </property>
+                    <property name="text">
+                     <string>MZN 0,00</string>
+                    </property>
+                   </widget>
+                  </item>
+                  <item>
+                   <spacer name="horizontalSpacer_9">
+                    <property name="orientation">
+                     <enum>Qt::Orientation::Horizontal</enum>
+                    </property>
+                    <property name="sizeHint" stdset="0">
+                     <size>
+                      <width>40</width>
+                      <height>20</height>
+                     </size>
+                    </property>
+                   </spacer>
+                  </item>
+                  <item>
+                   <widget class="QPushButton" name="btnFinalizar">
+                    <property name="styleSheet">
+                     <string notr="true">background-color: #4caf50;
+color: white;
+font-weight: bold;
+font-size: 16px;
+padding: 15px 25px;</string>
+                    </property>
+                    <property name="text">
+                     <string>Finalizar Venda</string>
+                    </property>
+                   </widget>
+                  </item>
+                 </layout>
+                </item>
+                <item>
+                 <layout class="QHBoxLayout" name="horizontalLayout_9">
+                  <item>
+                   <spacer name="horizontalSpacer_10">
+                    <property name="orientation">
+                     <enum>Qt::Orientation::Horizontal</enum>
+                    </property>
+                    <property name="sizeHint" stdset="0">
+                     <size>
+                      <width>40</width>
+                      <height>20</height>
+                     </size>
+                    </property>
+                   </spacer>
+                  </item>
+                  <item>
+                   <widget class="QPushButton" name="btnCancelar">
+                    <property name="styleSheet">
+                     <string notr="true">background-color: #f44336;
+color: white;
+font-weight: bold;
+padding: 12px 20px;</string>
+                    </property>
+                    <property name="text">
+                     <string>Cancelar Venda</string>
+                    </property>
+                   </widget>
+                  </item>
+                 </layout>
+                </item>
+               </layout>
+              </item>
+             </layout>
+            </widget>
+           </item>
+          </layout>
+         </widget>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+    </item>
+   </layout>
+  </widget>
+ </widget>
+ <resources>
+  <include location="resourcefiles.qrc"/>
+ </resources>
+ <connections/>
+</ui>
